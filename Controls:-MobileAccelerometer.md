@@ -1,6 +1,6 @@
 The MobileAccelerometer.as script will help you to know if a mobile device, with the accelerometer, is turning left, right or up. It’s just a quick script that will save you time.
 
-#How to use MobileAccelerometer
+## How to use MobileAccelerometer
 In order to use it, you will need to have a static instance of mono in the Main.as script. Once you have that, create an instance of the script wherever you want. Then, turn on the script by calling the function turnOn. This function will recieve as parameters the tolerance in x and y before showing true, though this values are optional because it already has default ones. Once it is turned on, you will only need to check the public values called keyLeft, keyRight and keyUp to know where is it looking.
 
 For example we can do the following:
