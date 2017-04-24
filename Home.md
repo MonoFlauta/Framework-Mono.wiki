@@ -2,6 +2,9 @@ Welcome to the Framework-Mono wiki!
 This is a framework for making AS3 Flash Games (Web, Mobile or Desktop) though you can use it as a AS3 framework. Feel free to use it, ask for stuff and/or help adding more to it!
 # Where can I start in order to use it?
 There are a few tutorials in my website http://monoflauta.com/portfolio/frameworkstools/framework-mono/ or you can just read the wiki here. If you have any questions, feel free to contact me or in the issues tab.
+
+Also, if you want to start coding with the Framework, you can check the Getting Started Page: https://github.com/MonoFlauta/Framework-Mono/wiki/Getting-Started
+
 # How can I help?
 If you want to help, you can do any of the following things:
 
