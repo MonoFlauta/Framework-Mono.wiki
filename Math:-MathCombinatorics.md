@@ -1,0 +1,1 @@
+The MathCombinatorics.as script will help you to get values of math combinatory. You will not need to instance this class, just call the static functions.
