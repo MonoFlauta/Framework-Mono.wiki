@@ -1,0 +1,1 @@
+The script of MathMatrix.as will help you with matrix equations. You will not need to instantiate, just call the static functions.
