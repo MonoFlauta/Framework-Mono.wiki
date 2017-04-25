@@ -1,0 +1,1 @@
+The MathGeometry.as script will help you to get values related with geometry. You will not need to instance this class, just call the static functions.
